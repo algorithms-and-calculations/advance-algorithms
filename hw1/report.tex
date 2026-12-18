@@ -2,12 +2,14 @@
 \documentclass[10pt,a4paper]{article}
 
 \usepackage[margin=1.1cm,top=0.9cm,bottom=0.9cm]{geometry}
-\usepackage{xepersian}
-\usepackage{enumitem}
 \usepackage{xcolor}
 
 \definecolor{accent}{HTML}{1F4E79}
 \definecolor{muted}{HTML}{555555}
+
+\usepackage[colorlinks=true,linkcolor=accent,urlcolor=accent,citecolor=accent,pdfborder={0 0 0}]{hyperref}
+\usepackage{xepersian}
+\usepackage{enumitem}
 
 \settextfont{Vazirmatn}
 
@@ -25,7 +27,7 @@
   {\normalsize راهبرد مینیمکس دونالد نات برای بازی \lr{Mastermind}}\\[6pt]
   {\large\bfseries مصطفی رمضانی}\\[2pt]
   {\normalsize شماره دانشجویی: \lr{154405026}}\\[3pt]
-  {\color{muted}\small مخزن: \lr{algorithms-and-calculations/advance-algorithms}}
+  {\color{muted}\small مخزن: \href{https://github.com/algorithms-and-calculations/advance-algorithms}{\lr{algorithms-and-calculations/advance-algorithms}}}
 \end{center}
 
 \vspace{2pt}
@@ -33,7 +35,7 @@
 \vspace{2pt}
 
 \section*{\color{accent}۱. معرفی}
-در سازمان گیت‌هاب \lr{algorithms-and-calculations} یک مخزن عمومی به نام \lr{advance-algorithms} موجود است (مجوز MIT، زبان Python) که تمرین اول درس الگوریتم‌های پیشرفته را در پوشه \lr{hw1} نگه می‌دارد. موضوع تمرین، پیاده‌سازی و تحلیل راهبرد مشهور دونالد نات برای شکستن کد بازی Mastermind است: نسخه استاندارد ۴ جایگاه و ۶ رنگ دارد (در مجموع ۱۲۹۶ کد ممکن) و بازخورد هر حدس به صورت تعداد مهره‌های سیاه (رنگ و جای درست) و سفید (رنگ درست، جای نادرست) اعلام می‌شود. هدف، انتخاب حدسی است که بدترین حالت (بزرگ‌ترین گروه باقی‌مانده) را کمینه کند تا رمز حداکثر در ۵ حدس پیدا شود.
+در سازمان گیت‌هاب \href{https://github.com/algorithms-and-calculations}{\lr{algorithms-and-calculations}} یک مخزن عمومی به نام \href{https://github.com/algorithms-and-calculations/advance-algorithms}{\lr{advance-algorithms}} موجود است (مجوز MIT، زبان Python) که تمرین اول درس الگوریتم‌های پیشرفته را در پوشه \lr{hw1} نگه می‌دارد. موضوع تمرین، پیاده‌سازی و تحلیل راهبرد مشهور دونالد نات برای شکستن کد بازی Mastermind است: نسخه استاندارد ۴ جایگاه و ۶ رنگ دارد (در مجموع ۱۲۹۶ کد ممکن) و بازخورد هر حدس به صورت تعداد مهره‌های سیاه (رنگ و جای درست) و سفید (رنگ درست، جای نادرست) اعلام می‌شود. هدف، انتخاب حدسی است که بدترین حالت (بزرگ‌ترین گروه باقی‌مانده) را کمینه کند تا رمز حداکثر در ۵ حدس پیدا شود.
 
 \section*{\color{accent}۲. ساختار مخزن}
 \begin{itemize}
